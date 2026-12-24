@@ -4,7 +4,10 @@ This library adheres to [Semantic Versioning](https://semver.org/) and [Keep a C
 
 ## Unreleased
 
-Nothing yet.
+### Changed
+
+- The minimum PHP version is now 8.4.
+- CI tests PHP 8.4, 8.5 and 8.6.
 
 ## 3.0.0
 
